@@ -1,0 +1,13 @@
+# Python environment and compilation
+.venv
+__pycache__
+*.pyc
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+
+# Streamlit-specific
+.streamlit/
+/temp/
